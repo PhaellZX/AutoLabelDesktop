@@ -7,6 +7,7 @@ def main():
     window = MainWindow()
     window.show()
     sys.exit(app.exec())
+    QApplication.setWindowIcon(QIcon(icon_path))
 
 if __name__ == "__main__":
     main()

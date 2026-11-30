@@ -1,0 +1,378 @@
+{
+    "version": "5.0.1",
+    "flags": {},
+    "shapes": [
+        {
+            "label": "white_queen",
+            "points": [
+                [
+                    663.99,
+                    173.57
+                ],
+                [
+                    713.56,
+                    289.12
+                ]
+            ],
+            "group_id": null,
+            "shape_type": "rectangle",
+            "flags": {}
+        },
+        {
+            "label": "black_rook",
+            "points": [
+                [
+                    301.79,
+                    324.96
+                ],
+                [
+                    363.38,
+                    436.73
+                ]
+            ],
+            "group_id": null,
+            "shape_type": "rectangle",
+            "flags": {}
+        },
+        {
+            "label": "white_knight",
+            "points": [
+                [
+                    723.73,
+                    218.32
+                ],
+                [
+                    765.12,
+                    313.31
+                ]
+            ],
+            "group_id": null,
+            "shape_type": "rectangle",
+            "flags": {}
+        },
+        {
+            "label": "white_rook",
+            "points": [
+                [
+                    767.99,
+                    245.02
+                ],
+                [
+                    816.32,
+                    333.78
+                ]
+            ],
+            "group_id": null,
+            "shape_type": "rectangle",
+            "flags": {}
+        },
+        {
+            "label": "white_king",
+            "points": [
+                [
+                    618.17,
+                    149.57
+                ],
+                [
+                    663.89,
+                    266.22
+                ]
+            ],
+            "group_id": null,
+            "shape_type": "rectangle",
+            "flags": {}
+        },
+        {
+            "label": "white_pawn",
+            "points": [
+                [
+                    697.15,
+                    275.87
+                ],
+                [
+                    738.87,
+                    349.02
+                ]
+            ],
+            "group_id": null,
+            "shape_type": "rectangle",
+            "flags": {}
+        },
+        {
+            "label": "black_pawn",
+            "points": [
+                [
+                    385.24,
+                    329.03
+                ],
+                [
+                    436.27,
+                    418.53
+                ]
+            ],
+            "group_id": null,
+            "shape_type": "rectangle",
+            "flags": {}
+        },
+        {
+            "label": "white_pawn",
+            "points": [
+                [
+                    592.34,
+                    221.76
+                ],
+                [
+                    626.02,
+                    282.63
+                ]
+            ],
+            "group_id": null,
+            "shape_type": "rectangle",
+            "flags": {}
+        },
+        {
+            "label": "black_pawn",
+            "points": [
+                [
+                    334.9,
+                    287.43
+                ],
+                [
+                    368.22,
+                    363.02
+                ]
+            ],
+            "group_id": null,
+            "shape_type": "rectangle",
+            "flags": {}
+        },
+        {
+            "label": "black_pawn",
+            "points": [
+                [
+                    356.02,
+                    306.58
+                ],
+                [
+                    400.7,
+                    385.61
+                ]
+            ],
+            "group_id": null,
+            "shape_type": "rectangle",
+            "flags": {}
+        },
+        {
+            "label": "black_pawn",
+            "points": [
+                [
+                    290.93,
+                    256.13
+                ],
+                [
+                    315.99,
+                    315.23
+                ]
+            ],
+            "group_id": null,
+            "shape_type": "rectangle",
+            "flags": {}
+        },
+        {
+            "label": "white_pawn",
+            "points": [
+                [
+                    631.86,
+                    235.34
+                ],
+                [
+                    669.04,
+                    298.52
+                ]
+            ],
+            "group_id": null,
+            "shape_type": "rectangle",
+            "flags": {}
+        },
+        {
+            "label": "white_pawn",
+            "points": [
+                [
+                    672.89,
+                    259.55
+                ],
+                [
+                    709.12,
+                    321.12
+                ]
+            ],
+            "group_id": null,
+            "shape_type": "rectangle",
+            "flags": {}
+        },
+        {
+            "label": "black_rook",
+            "points": [
+                [
+                    174.84,
+                    220.51
+                ],
+                [
+                    208.59,
+                    295.66
+                ]
+            ],
+            "group_id": null,
+            "shape_type": "rectangle",
+            "flags": {}
+        },
+        {
+            "label": "white_pawn",
+            "points": [
+                [
+                    422.67,
+                    228.95
+                ],
+                [
+                    459.68,
+                    295.32
+                ]
+            ],
+            "group_id": null,
+            "shape_type": "rectangle",
+            "flags": {}
+        },
+        {
+            "label": "white_bishop",
+            "points": [
+                [
+                    582.46,
+                    175.63
+                ],
+                [
+                    611.37,
+                    252.38
+                ]
+            ],
+            "group_id": null,
+            "shape_type": "rectangle",
+            "flags": {}
+        },
+        {
+            "label": "white_bishop",
+            "points": [
+                [
+                    550.77,
+                    186.89
+                ],
+                [
+                    583.32,
+                    260.75
+                ]
+            ],
+            "group_id": null,
+            "shape_type": "rectangle",
+            "flags": {}
+        },
+        {
+            "label": "black_king",
+            "points": [
+                [
+                    230.58,
+                    196.14
+                ],
+                [
+                    275.81,
+                    355.05
+                ]
+            ],
+            "group_id": null,
+            "shape_type": "rectangle",
+            "flags": {}
+        },
+        {
+            "label": "white_pawn",
+            "points": [
+                [
+                    511.91,
+                    193.27
+                ],
+                [
+                    540.96,
+                    244.75
+                ]
+            ],
+            "group_id": null,
+            "shape_type": "rectangle",
+            "flags": {}
+        },
+        {
+            "label": "black_pawn",
+            "points": [
+                [
+                    306.61,
+                    273.92
+                ],
+                [
+                    340.87,
+                    333.96
+                ]
+            ],
+            "group_id": null,
+            "shape_type": "rectangle",
+            "flags": {}
+        },
+        {
+            "label": "black_bishop",
+            "points": [
+                [
+                    254.44,
+                    252.01
+                ],
+                [
+                    307.12,
+                    377.05
+                ]
+            ],
+            "group_id": null,
+            "shape_type": "rectangle",
+            "flags": {}
+        },
+        {
+            "label": "black_bishop",
+            "points": [
+                [
+                    280.11,
+                    251.15
+                ],
+                [
+                    317.15,
+                    401.87
+                ]
+            ],
+            "group_id": null,
+            "shape_type": "rectangle",
+            "flags": {}
+        },
+        {
+            "label": "black_pawn",
+            "points": [
+                [
+                    208.79,
+                    231.89
+                ],
+                [
+                    246.14,
+                    332.18
+                ]
+            ],
+            "group_id": null,
+            "shape_type": "rectangle",
+            "flags": {}
+        }
+    ],
+    "imagePath": "chess_wood_05.png",
+    "imageData": null,
+    "imageHeight": 562,
+    "imageWidth": 1009
+}

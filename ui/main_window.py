@@ -1,6 +1,7 @@
 import os
+import sys
 from PySide6.QtCore import Qt, QThread, Signal, QRectF
-from PySide6.QtGui import QPixmap, QImage, QPainter, QPen, QColor, QFont
+from PySide6.QtGui import QPixmap, QImage, QPainter, QPen, QColor, QFont, QIcon
 from PySide6.QtWidgets import (
     QMainWindow, QWidget, QVBoxLayout, QHBoxLayout,
     QPushButton, QLabel, QLineEdit, QFileDialog, QComboBox,
@@ -11,6 +12,7 @@ from core.inference import InferenceEngine
 from core.exporter import AnnotationExporter
 from core.i18n import LANGUAGE_OPTIONS, tr
 
+from PySide6.QtGui import QIcon
 
 class WorkerThread(QThread):
     """
@@ -61,6 +63,10 @@ class MainWindow(QMainWindow):
         self.init_ui()
         self.retranslate_ui()
         self.init_engine_async()
+        base_dir = getattr(sys, "_MEIPASS", os.path.abspath(os.path.join(os.path.dirname(__file__), "..")))
+        icon_path = os.path.join(base_dir, "assets", "icons", "icon.png")
+        if os.path.exists(icon_path):
+            self.setWindowIcon(QIcon(icon_path))
 
     def init_ui(self):
         central_widget = QWidget()
