@@ -6,8 +6,8 @@ class AnnotationExporter:
     @staticmethod
     def to_yolo(results, output_dir):
         """
-        Exporta as anotações no formato YOLO TXT.
-        Formato por linha no txt: <class_id> <x_center> <y_center> <width> <height> (valores normalizados de 0 a 1)
+        Exports annotations in YOLO TXT format. 
+        Format per line in the .txt file: <class_id> <x_center> <y_center> <width> <height> (normalized values ​​from 0 to 1)
         """
         os.makedirs(output_dir, exist_ok=True)
         
@@ -22,13 +22,13 @@ class AnnotationExporter:
                 cls_id = ann["class_id"]
                 x1, y1, x2, y2 = ann["bbox"]
                 
-                # Converte coordenadas absolutas (xyxy) para YOLO (centro e tamanho normalizados)
+                # Converts absolute coordinates (xyxy) to YOLO format (normalized center and size)
                 box_width = x2 - x1
                 box_height = y2 - y1
                 x_center = x1 + (box_width / 2.0)
                 y_center = y1 + (box_height / 2.0)
                 
-                # Normalização
+                # Normalization
                 x_center /= width
                 y_center /= height
                 box_width /= width
@@ -42,7 +42,7 @@ class AnnotationExporter:
     @staticmethod
     def to_labelme(results, output_dir):
         """
-        Exporta no formato LabelMe JSON individual por imagem.
+        Exports in LabelMe JSON format, one file per image.
         """
         os.makedirs(output_dir, exist_ok=True)
         
@@ -77,7 +77,7 @@ class AnnotationExporter:
     @staticmethod
     def to_coco(results, output_dir):
         """
-        Exporta em um arquivo único no formato COCO JSON padrão.
+        Exports in a single file in the standard COCO JSON format.
         """
         os.makedirs(output_dir, exist_ok=True)
         coco_path = os.path.join(output_dir, "annotations_coco.json")

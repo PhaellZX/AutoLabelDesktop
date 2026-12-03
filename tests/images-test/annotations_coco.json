@@ -1,0 +1,243 @@
+{
+    "info": {
+        "description": "AutoLabelDesktop Dataset",
+        "version": "1.0",
+        "year": 2026,
+        "date_created": "2026-12-03"
+    },
+    "licenses": [],
+    "images": [
+        {
+            "id": 1,
+            "file_name": "Destaque-nova-lei-de-transito.jpg",
+            "width": 1200,
+            "height": 675
+        },
+        {
+            "id": 2,
+            "file_name": "racas-de-cachorro.jpg",
+            "width": 1024,
+            "height": 681
+        }
+    ],
+    "annotations": [
+        {
+            "id": 1,
+            "image_id": 1,
+            "category_id": 2,
+            "bbox": [
+                822.38,
+                258.32,
+                368.09000000000003,
+                247.7
+            ],
+            "area": 91175.89300000001,
+            "segmentation": [],
+            "iscrowd": 0
+        },
+        {
+            "id": 2,
+            "image_id": 1,
+            "category_id": 2,
+            "bbox": [
+                597.68,
+                311.1,
+                234.17000000000007,
+                175.27999999999997
+            ],
+            "area": 41045.31760000001,
+            "segmentation": [],
+            "iscrowd": 0
+        },
+        {
+            "id": 3,
+            "image_id": 1,
+            "category_id": 2,
+            "bbox": [
+                232.49,
+                275.66,
+                314.78,
+                247.93
+            ],
+            "area": 78043.40539999999,
+            "segmentation": [],
+            "iscrowd": 0
+        },
+        {
+            "id": 4,
+            "image_id": 1,
+            "category_id": 2,
+            "bbox": [
+                75.16,
+                320.08,
+                174.42000000000002,
+                153.14000000000004
+            ],
+            "area": 26710.67880000001,
+            "segmentation": [],
+            "iscrowd": 0
+        },
+        {
+            "id": 5,
+            "image_id": 1,
+            "category_id": 2,
+            "bbox": [
+                15.61,
+                365.72,
+                58.730000000000004,
+                42.36999999999995
+            ],
+            "area": 2488.390099999997,
+            "segmentation": [],
+            "iscrowd": 0
+        },
+        {
+            "id": 6,
+            "image_id": 1,
+            "category_id": 2,
+            "bbox": [
+                1123.62,
+                292.77,
+                76.15000000000009,
+                188.69
+            ],
+            "area": 14368.743500000017,
+            "segmentation": [],
+            "iscrowd": 0
+        },
+        {
+            "id": 7,
+            "image_id": 1,
+            "category_id": 7,
+            "bbox": [
+                578.49,
+                301.74,
+                102.20000000000005,
+                93.44999999999999
+            ],
+            "area": 9550.590000000004,
+            "segmentation": [],
+            "iscrowd": 0
+        },
+        {
+            "id": 8,
+            "image_id": 1,
+            "category_id": 2,
+            "bbox": [
+                1123.93,
+                292.61,
+                75.5,
+                94.81
+            ],
+            "area": 7158.155,
+            "segmentation": [],
+            "iscrowd": 0
+        },
+        {
+            "id": 9,
+            "image_id": 2,
+            "category_id": 16,
+            "bbox": [
+                702.03,
+                182.34,
+                214.26,
+                427.49
+            ],
+            "area": 91594.0074,
+            "segmentation": [],
+            "iscrowd": 0
+        },
+        {
+            "id": 10,
+            "image_id": 2,
+            "category_id": 16,
+            "bbox": [
+                259.05,
+                232.48,
+                165.72999999999996,
+                390.65
+            ],
+            "area": 64742.42449999998,
+            "segmentation": [],
+            "iscrowd": 0
+        },
+        {
+            "id": 11,
+            "image_id": 2,
+            "category_id": 16,
+            "bbox": [
+                65.96,
+                179.49,
+                215.55,
+                444.61
+            ],
+            "area": 95835.6855,
+            "segmentation": [],
+            "iscrowd": 0
+        },
+        {
+            "id": 12,
+            "image_id": 2,
+            "category_id": 16,
+            "bbox": [
+                567.25,
+                233.3,
+                170.58000000000004,
+                374.47999999999996
+            ],
+            "area": 63878.79840000001,
+            "segmentation": [],
+            "iscrowd": 0
+        },
+        {
+            "id": 13,
+            "image_id": 2,
+            "category_id": 16,
+            "bbox": [
+                406.97,
+                236.51,
+                168.94999999999993,
+                368.70000000000005
+            ],
+            "area": 62291.86499999998,
+            "segmentation": [],
+            "iscrowd": 0
+        },
+        {
+            "id": 14,
+            "image_id": 2,
+            "category_id": 14,
+            "bbox": [
+                408.09,
+                236.47,
+                165.71999999999997,
+                363.0899999999999
+            ],
+            "area": 60171.27479999998,
+            "segmentation": [],
+            "iscrowd": 0
+        }
+    ],
+    "categories": [
+        {
+            "id": 2,
+            "name": "car",
+            "supercategory": "none"
+        },
+        {
+            "id": 7,
+            "name": "truck",
+            "supercategory": "none"
+        },
+        {
+            "id": 16,
+            "name": "dog",
+            "supercategory": "none"
+        },
+        {
+            "id": 14,
+            "name": "bird",
+            "supercategory": "none"
+        }
+    ]
+}

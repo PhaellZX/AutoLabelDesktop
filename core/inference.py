@@ -6,10 +6,11 @@ from ultralytics import YOLO
 class InferenceEngine:
     def __init__(self, model_path="yolov8n.pt"):
         """
-        Inicializa o motor de inferência de forma segura.
+        Initializes the inference engine in a secure manner.
         """
         self.model_path = model_path
-        self.device = "cpu"
+        # Auto-detectar GPU CUDA
+        self.device = "cuda" if torch.cuda.is_available() else "cpu"
         print(f"[INFO] Utilizando dispositivo: {self.device.upper()}")
 
         try:

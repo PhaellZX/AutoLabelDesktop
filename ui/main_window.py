@@ -16,7 +16,7 @@ from PySide6.QtGui import QIcon
 
 class WorkerThread(QThread):
     """
-    Thread separada para rodar a inferência sem travar a interface gráfica.
+    Separate thread to run inference without freezing the graphical interface.
     """
     progress = Signal(int, int, str, dict)
     finished = Signal(dict)
@@ -121,8 +121,13 @@ class MainWindow(QMainWindow):
 
         params_h = QHBoxLayout()
         self.format_label = QLabel()
+        # Constantes para formatos de exportação (evita problemas com tradução)
+        FORMAT_YOLO = 0
+        FORMAT_LABELME = 1
+        FORMAT_COCO = 2
+
         self.format_combo = QComboBox()
-        self.format_combo.addItems(["YOLO TXT", "LabelMe JSON", "COCO JSON"])
+        self.format_combo.addItems(["format_yolo", "format_labelme", "format_coco"])
         params_h.addWidget(self.format_label)
         params_h.addWidget(self.format_combo)
 
@@ -322,12 +327,22 @@ class MainWindow(QMainWindow):
             QMessageBox.critical(self, self.t("dialog_error_title"), self.t("err_invalid_input"))
             return
 
+        # Validar output_dir - criar se não existir
         if not output_dir:
             QMessageBox.critical(self, self.t("dialog_error_title"), self.t("err_invalid_output"))
             return
+        if not os.path.exists(output_dir):
+            try:
+                os.makedirs(output_dir, exist_ok=True)
+                self.log(f"[INFO] Created output directory: {output_dir}")
+            except Exception as e:
+                QMessageBox.critical(self, self.t("dialog_error_title"), f"[ERROR] Cannot create output directory:\n{e}")
+                return
 
+        # Validar confiança (range 0-1)
         try:
             conf = float(self.conf_input.text().replace(",", "."))
+            conf = max(0.0, min(1.0, conf))  # Clamp entre 0 e 1
         except ValueError:
             conf = 0.25
 
@@ -346,10 +361,12 @@ class MainWindow(QMainWindow):
 
         self.btn_run.setEnabled(False)
         self.progress_bar.setValue(0)
-        self.results_data = {}
+        self.results_data.clear()  # Limpar dados de sessões anteriores para evitar memory leak
         self.image_selector.blockSignals(True)
-        self.image_selector.clear()
-        self.image_selector.blockSignals(False)
+        try:
+            self.image_selector.clear()
+        finally:
+            self.image_selector.blockSignals(False)
         self.log(self.t("log_starting"))
 
         needs_reload = (
@@ -369,6 +386,7 @@ class MainWindow(QMainWindow):
         self.worker = WorkerThread(self.inference_engine, input_dir, conf)
         self.worker.progress.connect(self.on_progress)
         self.worker.finished.connect(self.on_finished)
+        self.worker.finished.connect(self.worker.deleteLater)  # Cleanup do thread
         self.worker.error.connect(self.on_error)
         self.worker.start()
 
@@ -390,15 +408,16 @@ class MainWindow(QMainWindow):
     def on_finished(self, results):
         self.results_data = results
         output_dir = self.output_path_input.text().strip()
-        export_format = self.format_combo.currentText()
-
+        export_format_idx = self.format_combo.currentIndex()
+        
         self.log(self.t("log_saving"))
-
-        if export_format == "YOLO TXT":
+        
+        # Usar índice para comparação (não texto - evita problemas com tradução)
+        if export_format_idx == 0:
             AnnotationExporter.to_yolo(results, output_dir)
-        elif export_format == "LabelMe JSON":
+        elif export_format_idx == 1:
             AnnotationExporter.to_labelme(results, output_dir)
-        elif export_format == "COCO JSON":
+        elif export_format_idx == 2:
             AnnotationExporter.to_coco(results, output_dir)
 
         self.btn_run.setEnabled(True)
